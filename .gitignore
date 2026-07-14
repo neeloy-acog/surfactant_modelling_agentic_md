@@ -1,0 +1,28 @@
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ipynb_checkpoints/
+
+# GROMACS files
+*.trr
+*.xtc
+*.edr
+*.tpr
+*.log
+*.cpt
+*#*
+temp*
+# Do not track GROMACS backup files (e.g. #topol.top.1#)
+\#*#
+# Packmol temporary files
+*.tmp
+pack.log
+
+# System files
+.DS_Store
